@@ -1,0 +1,5 @@
+===== PERSONAL EXPENSE TRACKER REPORT =====
+
+Highest Spending Category: Shopping
+Average Daily Spending: 776.6666666666666
+Total Spending: 9320
